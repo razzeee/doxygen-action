@@ -13,7 +13,8 @@ An `edge` tag has been created, tracking the version of doxygen available on the
 ### Supported Tags
 | Action Version | Doxygen Version  | Alpine Version | Tag Aliases |
 |----------------|------------------|----------------|-------------|
-| edge           | 1.13.2-r0        | edge           |             |
+| edge           | 1.16.1-r0        | edge           |             |
+| 1.16.1         | 1.16.1-r0        | edge           | v1, v1.16   |
 | 1.12.0         | 1.12.0-r0        | 3.21           | v1, v1.12   |
 | 1.11.0         | 1.11.0-r0        | 3.20           | v1, v1.11   |
 | 1.9.8          | 1.9.8-r0         | 3.19           | v1.9        |
